@@ -1,8 +1,6 @@
 # enci
 
-A minimal, clean-room Windows `nc` (netcat) alternative for TCP listening, connecting, and stdio/process relay, written in C using only documented Win32 and Winsock2 APIs.
-
-No packing, no obfuscation: inspect the source, build it yourself, hash it, and allowlist it.
+Custom lightweight `nc` (netcat) for Windows, built as a simple TCP listener and connector. Written in plain C using standard Win32/Winsock2 APIs — no dependencies, no packing, just build and run.
 
 ## Features
 
